@@ -1,3 +1,3 @@
-module github.com/Yandex-Practicum/sprint9-final
+module github.com/yar-al/go-max-number
 
 go 1.24.1
